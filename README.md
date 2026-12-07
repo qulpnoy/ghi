@@ -7,4 +7,4 @@ URL=$(curl -s https://api.github.com/repos/rustdesk/rustdesk/releases/latest \
 echo "$URL"
 wget "$URL" -O rustdesk.deb
 sudo apt install -y ./rustdesk.deb
-https://drive.google.com/file/d/1Ra7cx0G5sbogzwHZk_6bxfwtCujqPOIS/view?usp=sharing
+
